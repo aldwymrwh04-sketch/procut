@@ -1,0 +1,6 @@
+{
+  "name": "ProCut Studio",
+  "description": "استوديو احترافي لتحرير الفيديو والمؤثرات البصرية والصوتية والذكاء الاصطناعي بواجهة عربية كاملة",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
